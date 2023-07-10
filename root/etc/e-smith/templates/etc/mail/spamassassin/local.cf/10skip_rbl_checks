@@ -1,0 +1,3 @@
+{
+    return "skip_rbl_checks " . ($spamassassin{SkipRBLChecks} || 0); 
+}

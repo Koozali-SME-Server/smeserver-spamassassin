@@ -1,0 +1,2 @@
+bayes_path /var/spool/spamd/.spamassassin/bayes
+bayes_file_mode 750

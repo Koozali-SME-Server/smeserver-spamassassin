@@ -1,0 +1,8 @@
+{
+    if (($spamassassin{UseAutoWhitelist} || "0") eq "1")
+    {
+        $OUT = "use_auto_whitelist 1\n";
+        $OUT .= "auto_whitelist_path /var/spool/spamd/.spamassassin/auto-whitelist\n";
+        $OUT .= "auto_whitelist_file_mode 750\n";
+    }
+}

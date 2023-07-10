@@ -1,0 +1,18 @@
+{
+  
+  # Default options to spamd
+  #SPAMDOPTIONS="-c -m5 -H --razor-home-dir='/var/lib/razor/' --razor-log-file='sys-syslog'"
+  # previous sme9 options
+  # -u spamd --syslog=stderr --ipv4-only
+  my @args  = qw(-u spamd -c -m5 -H --ipv4-only --razor-home-dir='/var/lib/razor/' --razor-log-file='sys-syslog');
+
+  my $bayes = $spamassassin{'UseBayes'} || '0';
+  my $tell  = $spamassassin{'SpamLearning'} || 'disabled';
+
+  if ($bayes =~ m/^1|yes|on|enabled$/ && $tell =~ m/^1|yes|on|enabled$/){
+    push @args, '--allow-tell';
+  }
+
+  $OUT .= "SPAMDOPTIONS=\"@args\"";
+
+}

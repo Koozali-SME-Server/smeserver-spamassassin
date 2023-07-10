@@ -1,0 +1,8 @@
+{
+   my $pyzor_timeout = ($spamassassin{PyzorTimeout} || 0);
+   if ($pyzor_timeout ne '0')
+   {
+      return "pyzor_timeout " . ($pyzor_timeout);
+   }
+}
+

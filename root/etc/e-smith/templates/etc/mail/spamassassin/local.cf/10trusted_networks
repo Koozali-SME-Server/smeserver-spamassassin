@@ -1,0 +1,4 @@
+{
+    $OUT = "clear_trusted_networks\n";
+    $OUT .= "trusted_networks $LocalIP " . ($spamassassin{TrustedNetworks} || '');
+}

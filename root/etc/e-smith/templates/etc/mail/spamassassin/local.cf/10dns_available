@@ -1,0 +1,3 @@
+{
+   return "dns_available " . ($spamassassin{DNSAvailable} || 'yes');
+}

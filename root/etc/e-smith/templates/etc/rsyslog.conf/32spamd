@@ -1,0 +1,5 @@
+
+#spamd
+:programname, isequal, "spamd"            /var/log/spamd/spamd.log
+& stop
+

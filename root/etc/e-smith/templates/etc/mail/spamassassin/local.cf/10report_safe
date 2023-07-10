@@ -1,0 +1,3 @@
+{
+    return "report_safe " .  ($spamassassin{ReportSafe} || 0);
+}

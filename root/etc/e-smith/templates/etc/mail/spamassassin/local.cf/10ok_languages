@@ -1,0 +1,7 @@
+{
+    $langs = ($spamassassin{OkLanguages} || 'all');
+    return "" if $langs eq 'all';
+    $OUT = "loadplugin     Mail::SpamAssassin::Plugin::TextCat\n";
+    $OUT .=  "ok_languages $langs";
+    return $OUT;
+}

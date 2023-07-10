@@ -1,0 +1,7 @@
+{
+    return "" unless ($spamassassin{SubjectTag} eq 'enabled');
+
+    return "" unless ($spamassassin{Subject});
+
+    return "rewrite_header Subject $spamassassin{Subject}";
+}

@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -12,7 +12,7 @@ Group: Networking/Daemons
 Source: %{name}-%{version}.tar.xz
 
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
-Requires: e-smith-email >= 4.13.0-38
+Requires: smeserver-email >= 4.13.0-38
 Requires: headermatch
 Requires: spamassassin >= 4.0.0
 Requires: perl(Crypt::OpenSSL::Bignum)
@@ -24,9 +24,9 @@ Requires: perl(Compress::Zlib)
 Requires: perl(Mail::DKIM)
 Requires: perl(Mail::DMARC) >= 1.20200214
 Requires: ucspi-tcp daemontools
-Requires: e-smith-lib >= 1.13.1-90
-Requires: e-smith-base >= 4.13.16
-Requires: e-smith-qmail >= 1.9.0-09sme02
+Requires: smeserver-lib >= 1.13.1-90
+Requires: smeserver-base >= 4.13.16
+Requires: smeserver-qmail >= 1.9.0-09sme02
 Requires: smeserver-clamav >= 2.7.0
 Requires: perl-Razor-Agent
 Requires: DCC
@@ -35,13 +35,16 @@ Obsoletes: FuzzyOcr
 Obsoletes: e-smith-spamassassin
 Provides: e-smith-spamassassin
 BuildArchitectures: noarch
-BuildRequires: e-smith-devtools >= 1.11.0-12
+BuildRequires: smeserver-devtools >= 1.11.0-12
 AutoReqProv: no
 
 %description
 SME Server - spamassassin anti-spam module
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 

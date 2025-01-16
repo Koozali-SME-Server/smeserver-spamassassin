@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 4
+%define release 5
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -23,7 +23,7 @@ Requires: perl(Net::Ident)
 Requires: perl(Compress::Zlib)
 Requires: perl(Mail::DKIM)
 Requires: perl(Mail::DMARC) >= 1.20200214
-Requires: ucspi-tcp daemontools
+Requires: ucspi-tcp 
 Requires: smeserver-lib >= 1.13.1-90
 Requires: smeserver-base >= 4.13.16
 Requires: smeserver-qmail >= 1.9.0-09sme02
@@ -42,6 +42,9 @@ AutoReqProv: no
 SME Server - spamassassin anti-spam module
 
 %changelog
+* Wed Jan 15 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-5.sme
+- remove Requires daemontools [SME: 12566]
+
 * Tue Aug 13 2024 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-4.sme
 - fix new log does not fill after log rotate [SME: 12689]
 

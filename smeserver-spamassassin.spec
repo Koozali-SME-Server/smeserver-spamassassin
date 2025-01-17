@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 5
+%define release 6
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -42,6 +42,9 @@ AutoReqProv: no
 SME Server - spamassassin anti-spam module
 
 %changelog
+* Fri Jan 17 2025 Brian Read <brianr@koozali.org> 11.0.0-6.sme
+- Add ignoredir in spec file for /var/service/qpsmtpd and s and u variants [SME: 12873]
+
 * Wed Jan 15 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-5.sme
 - remove Requires daemontools [SME: 12566]
 
@@ -525,8 +528,10 @@ rm -f %{name}-%{version}-%{release}-filelist
     --dir /usr/lib/systemd/system/spamd.service.d 'attr(0755,root,root)' \
     --dir /usr/lib/systemd/system/spamassassin.service.d 'attr(0755,root,root)' \
     --dir /var/service/qpsmtpd/.spamassassin 'attr(2750,spamd,spamd)' \
-    |grep  -v "/var/service/qpsmtpd$" \
-    |grep  -v "/var/service$" \
+    --ignoredir "/var/service" \
+    --ignoredir "/var/service/qpsmtpd" \
+    --ignoredir "/var/service/uqpsmtpd" \
+    --ignoredir "/var/service/sqpsmtpd" \
     > %{name}-%{version}-%{release}-filelist
 
 %pre

@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 6
+%define release 7
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -42,6 +42,9 @@ AutoReqProv: no
 SME Server - spamassassin anti-spam module
 
 %changelog
+* Mon Feb 24 2025 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-7.sme 
+- run sa_update after install [SME: 12941]
+
 * Fri Jan 17 2025 Brian Read <brianr@koozali.org> 11.0.0-6.sme
 - Add ignoredir in spec file for /var/service/qpsmtpd and s and u variants [SME: 12873]
 

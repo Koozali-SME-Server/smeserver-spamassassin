@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 7
+%define release 8
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -42,6 +42,9 @@ AutoReqProv: no
 SME Server - spamassassin anti-spam module
 
 %changelog
+* Tue Apr 08 2025 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-8.sme
+- Remove old createlink [SME: 12940]
+
 * Mon Feb 24 2025 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-7.sme 
 - run sa_update after install [SME: 12941]
 

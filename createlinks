@@ -24,7 +24,7 @@ foreach (qw(
         bootstrap-console-save
         console-save
         email-update
-	smeserver-spamassassin-update
+        smeserver-spamassassin-update
     ));
 }
 
@@ -32,7 +32,6 @@ foreach (qw(
 $event="smeserver-spamassassin-update";
 event_link("systemd-default", $event, "88"); # updates all the service files etc
 event_link("systemd-reload", $event, "89"); # systemctl daemon-reload
-event_link("spamassassin-update", $event, "99"); # Hopefully restarts spamassassin
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/spamassassin");
 templates2events("/etc/rsyslog.conf",$event);
 templates2events("/etc/sysconfig/spamassassin",$event);

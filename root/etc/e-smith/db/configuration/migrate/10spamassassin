@@ -1,6 +1,8 @@
 {
     my $sa = $DB->get("spamassassin") or return;
 
+    $DB->set_prop('spamassassin', "type", "configuration") if  ${'spamassassin'}{type} eq "service";
+
     my %old2new = ( 
 		    required_hits	=> "TagLevel",
 		    skip_rbl_checks	=> "SkipRBLChecks",

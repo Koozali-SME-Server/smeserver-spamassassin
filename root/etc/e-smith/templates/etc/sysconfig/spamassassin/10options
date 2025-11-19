@@ -6,8 +6,8 @@
   # -u spamd --syslog=stderr --ipv4-only
   my @args  = qw(-u spamd -c -m5 -H --ipv4-only --razor-home-dir='/var/lib/razor/' --razor-log-file='sys-syslog');
 
-  my $bayes = $spamassassin{'UseBayes'} || '0';
-  my $tell  = $spamassassin{'SpamLearning'} || 'disabled';
+  my $bayes = $spamassassin{'UseBayes'} || '1';
+  my $tell  = $spamassassin{'SpamLearning'} || 'enabled';
 
   if ($bayes =~ m/^1|yes|on|enabled$/ && $tell =~ m/^1|yes|on|enabled$/){
     push @args, '--allow-tell';

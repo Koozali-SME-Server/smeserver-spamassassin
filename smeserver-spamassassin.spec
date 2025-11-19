@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 9
+%define release 10
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -42,6 +42,10 @@ AutoReqProv: no
 SME Server - spamassassin anti-spam module
 
 %changelog
+* Tue Nov 18 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-10.sme
+- enable USeBayes and Spamlearning by default [SME: 13133]
+  UseBayesAutoLearn remains disabled by default 
+
 * Mon Nov 10 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-9.sme
 - change spamassassin type from service to configuration [SME: 11367]
 

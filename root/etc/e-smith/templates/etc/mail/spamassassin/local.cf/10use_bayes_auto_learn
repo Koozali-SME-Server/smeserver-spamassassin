@@ -1,5 +1,5 @@
 {
-    return "# bayes disabled" unless $spamassassin{UseBayes};
+    return "# bayes disabled" unless (($spamassassin{UseBayes} || 1) eq 0);
 
     my $AutoLearn = $spamassassin{UseBayesAutoLearn} || 0;
     # default SA value of 12 is too high

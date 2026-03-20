@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 12
+%define release 13
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -42,7 +42,7 @@ AutoReqProv: no
 SME Server - spamassassin anti-spam module
 
 %changelog
-* Thu Mar 19 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-12.sme
+* Thu Mar 19 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-13.sme
 - use dovecot-lda and sieve to sort spam to junkmail [SME: 13476]
 
 * Wed Dec 10 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-11.sme

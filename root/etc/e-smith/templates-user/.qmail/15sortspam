@@ -11,6 +11,5 @@
 
     return "# sortspam disabled" unless ($do_sortspam eq "enabled");
 
-    return qq(| condredirect $USERNAME-junkmail headermatch 'X-Spam-Status: Yes');
-
+    return qq(|headermatch 'X-Spam-Status: Yes' && /var/qmail/bin/preline -f /usr/libexec/dovecot/dovecot-lda -a "\$RECIPIENT" -d "\$USER" -m "junkmail" ; if [ $? -ne 0 ] ; then exit -1; else exit 99; fi;);
 }

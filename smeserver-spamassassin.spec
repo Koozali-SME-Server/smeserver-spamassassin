@@ -43,7 +43,7 @@ SME Server - spamassassin anti-spam module
 
 %changelog
 * Tue Aug 04 2026 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-15.sme
-- Update wbl lists to welcome and unwelcome
+- Update wbl lists to welcome and unwelcome [SME: 13687]
 
 * Sat Jun 13 2026 Brian Read <brianr@koozali.org> 11.0.0-14.sme
 - Fix UseBayes template expansion logic [SME: 13133]

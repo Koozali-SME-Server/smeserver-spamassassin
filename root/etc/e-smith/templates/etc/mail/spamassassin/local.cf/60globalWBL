@@ -12,9 +12,9 @@
         if ($parameter eq "type") {next;}
  
         if ($value eq "White") {
-            $OUT .= "whitelist_from " . $parameter . "\n";
+            $OUT .= "welcomelist_from " . $parameter . "\n";
         } elsif ($value eq "Black") {
-            $OUT .= "blacklist_from " . $parameter . "\n";
+            $OUT .= "unwelcomelist_from " . $parameter . "\n";
         }
     } 
 } 

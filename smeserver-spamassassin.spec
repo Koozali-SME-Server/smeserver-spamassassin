@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 14
+%define release 15
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -42,6 +42,9 @@ AutoReqProv: no
 SME Server - spamassassin anti-spam module
 
 %changelog
+* Tue Aug 04 2026 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-15.sme
+- Update wbl lists to welcome and unwelcome
+
 * Sat Jun 13 2026 Brian Read <brianr@koozali.org> 11.0.0-14.sme
 - Fix UseBayes template expansion logic [SME: 13133]
 
@@ -52,7 +55,7 @@ SME Server - spamassassin anti-spam module
 - fix spamassassin not starting on reboot [SME: 13087]
 
 * Tue Nov 18 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-10.sme
-- enable USeBayes and Spamlearning by default [SME: 13133]
+- enable UseBayes and Spamlearning by default [SME: 13133]
   UseBayesAutoLearn remains disabled by default 
 
 * Mon Nov 10 2025 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-9.sme

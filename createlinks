@@ -48,6 +48,3 @@ templates2events("/etc/rsyslog.conf",$event);
 templates2events("/etc/sysconfig/spamassassin",$event);
 safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/rsyslog");
 
-# email-update events required?
-$event = "email-update";
-safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/spamassassin");

@@ -4,7 +4,7 @@ Summary: SME Server - spamassassin anti-spam module
 %define name smeserver-spamassassin
 Name: %{name}
 %define version 11.0.0
-%define release 15
+%define release 16
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL2.0
@@ -42,6 +42,9 @@ AutoReqProv: no
 SME Server - spamassassin anti-spam module
 
 %changelog
+* Wed Dec 02 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-16.sme
+- set --max-size at service startup [SME: 13799]
+
 * Tue Aug 04 2026 John Crisp <jcrisp@safeandsoundit.co.uk> 11.0.0-15.sme
 - Update wbl lists to welcome and unwelcome [SME: 13687]
 

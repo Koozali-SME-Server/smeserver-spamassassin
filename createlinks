@@ -28,6 +28,16 @@ foreach (qw(
     ));
 }
 
+foreach (qw(
+		 console-save
+		 email-update
+		 smeserver-qpsmtpd-update
+	  ))
+{
+templates2events("/etc/sysconfig/spamassassin",$_);
+safe_symlink("restart", "root/etc/e-smith/events/$_/services2adjust/spamassassin");
+}
+
 # spamassassin-update events
 $event="smeserver-spamassassin-update";
 event_link("systemd-default", $event, "88"); # updates all the service files etc

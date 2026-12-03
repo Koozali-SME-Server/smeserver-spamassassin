@@ -13,13 +13,6 @@
     push @args, '--allow-tell';
   }
 
-  my $size = $spamassassin{MaxMessageSize} || '';
-  $size =~ tr/_//d;
-  if ($size =~ m/^\d+$/)
-  {
-      push @args, "--max-size=$size";
-  }
-
   $OUT .= "SPAMDOPTIONS=\"@args\"";
 
 }
